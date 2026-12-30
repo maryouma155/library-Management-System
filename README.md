@@ -2,6 +2,9 @@
 
 A Java Swing desktop application for managing a library's books, users, and borrowing transactions. The application uses JDBC to connect to a MySQL or MariaDB database.
 
+https://github.com/user-attachments/assets/90bdeb30-7a03-4967-83f3-9fd48d2d1c07
+
+
 ## Features
 
 - Login with admin and regular-user roles
